@@ -15,6 +15,8 @@ export const PartnersImage = styled(LazyLoadImage)`
 	${Medias.DESKTOP} {
 		height: 50px;
 		margin: 0 25px;
+		aspect-ratio: 4 / 1;
+		object-fit: contain;
 	}
 
 	${Medias.TABLET} {

@@ -5,14 +5,14 @@ import { PartnersElement, PartnersLink, PartnersImage } from './Partners.styles'
 const Partners: FC = () => {
 	const partners = [
 		{
+			link: 'https://www.shiftcar.com.br/',
+			image: '/images/partners/shift.png',
+			name: 'Shift Car',
+		},
+		{
 			link: 'https://www.7place.com.br/',
 			image: '/images/partners/7place.png',
 			name: '7place',
-		},
-		{
-			link: 'https://www.gtocs.com.br/',
-			image: '/images/partners/gto.png',
-			name: 'GTO Car Specialists',
 		},
 		{
 			link: 'https://www.autoshoppingcuritiba.com.br/',
@@ -20,9 +20,14 @@ const Partners: FC = () => {
 			name: 'AutoShopping Curitiba',
 		},
 		{
-			link: 'https://www.autowynn.com.br/',
-			image: '/images/partners/autowynn.png',
-			name: 'Auto Wynn',
+			link: 'https://www.rotta8veiculos.com.br/',
+			image: '/images/partners/rotta-8.png',
+			name: 'Rotta 8 Veículos',
+		},
+		{
+			link: 'https://www.afanmultimarcas.com.br/',
+			image: '/images/partners/afan-multimarcas.png',
+			name: 'Afan Multimarcas',
 		},
 	]
 
